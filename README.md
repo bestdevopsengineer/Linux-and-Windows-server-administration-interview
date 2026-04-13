@@ -1,6 +1,6 @@
 # Linux-and-Windows-server-administration-interview
 
-Linux Administration
+# Linux Administration
 User & group management
 
 File permissions (chmod, chown, ACLs)
@@ -19,7 +19,7 @@ Cron jobs
 
 Disk management (LVM, partitions, fstab)
 
-Windows Server Administration
+# Windows Server Administration
 Active Directory basics
 
 Users, groups, OU management
@@ -38,7 +38,7 @@ File sharing & NTFS permissions
 
 Event Viewer troubleshooting
 
-Cross‑platform IT Infrastructure Tasks
+# Cross‑platform IT Infrastructure Tasks
 Monitoring & alerting
 
 Patch management
